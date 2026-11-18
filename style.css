@@ -29,6 +29,10 @@ h2{font-size:clamp(1.45rem,3vw,2rem)}
 .secondary{background:transparent;color:var(--green)}
 figure{margin:0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:5px}
+.portrait{max-width:420px;justify-self:end}
+.portrait img{aspect-ratio:4/5;object-fit:cover}
+.footer-links{display:flex;gap:1.25rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 figcaption{font-size:.81rem;color:var(--muted);margin-top:.5rem}
 .home-links,.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
 .home-links{margin-top:clamp(2.5rem,6vw,5rem)}
@@ -45,4 +49,4 @@ figcaption{font-size:.81rem;color:var(--muted);margin-top:.5rem}
 .placeholder section+section{margin-top:1.5rem}
 .placeholder p{margin-bottom:0}
 .footer{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1rem;padding-block:1.25rem;color:var(--muted);font-size:.86rem}
-@media(max-width:690px){.wrap{width:calc(100% - 32px)}.hero,.home-links,.topic-grid{grid-template-columns:1fr}.hero figure{max-width:440px}.bar{gap:.55rem 1rem}}
+@media(max-width:690px){.wrap{width:calc(100% - 32px)}.hero,.home-links,.topic-grid{grid-template-columns:1fr}.hero figure{max-width:360px;justify-self:start}.bar{gap:.55rem 1rem}}
