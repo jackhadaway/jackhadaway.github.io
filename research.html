@@ -14,20 +14,34 @@
 <nav aria-label="Main navigation"><a href="index.html">About</a><a href="research.html" aria-current="page">Research</a><a href="writing.html">Writing Portfolio</a></nav>
 </div></header>
 <main id="main" class="wrap" tabindex="-1">
-<div class="page-intro"><p class="eyebrow">Applied Mathematics</p><h1>Research interests</h1><p class="intro">I’m interested in how mathematical tools can help explain what learning systems capture and when their predictions generalize.</p></div>
-<section id="interests" class="topic-grid" aria-label="Research topics">
-<article><h2>Representation learning</h2><p>How do models encode structure in data, and which parts of that structure survive in the learned representation?</p></article>
-<article><h2>Generalization</h2><p>What helps a model perform well on examples it hasn’t seen during training?</p></article>
-<article><h2>Knowledge graph completion</h2><p>How can a model use known entities and relationships to predict missing links in a graph?</p></article>
-<article><h2>Optimal transport</h2><p>How can the cost of moving mass between distributions help us compare them?</p></article>
+<div class="page-intro research-intro">
+<p class="eyebrow">Applied Mathematics · Machine Learning</p>
+<h1>Research</h1>
+<p class="intro">My interests lie at the intersection of applied mathematics and machine learning, particularly geometric and topological approaches to learning on graphs. I am interested in how models can exploit relational structure to generalize beyond the entities and examples encountered during training.</p>
+</div>
+<section id="current-work" class="research-section" aria-labelledby="current-work-heading">
+<h2 id="current-work-heading">Current work</h2>
+<article class="research-project" aria-labelledby="phot-heading">
+<div class="project-header">
+<div><h3 id="phot-heading">PHOT</h3><p class="project-subtitle">Persistent homology and optimal transport for inductive knowledge graph completion</p></div>
+<span class="project-status">Manuscript in preparation</span>
+</div>
+<p class="project-meta">Formerly HOT-KG</p>
+<p>PHOT investigates whether topological features and transport-based comparisons can improve inductive knowledge graph completion: predicting missing links involving entities that were not seen during training.</p>
+<p>Our approach builds on a supervised, ULTRA-inspired architecture that combines relation-graph encoding with query-conditioned message passing. We augment this backbone with persistent homology over a learned, query-dependent filtration and an optimal transport readout that compares local relational structure. We are evaluating how these components contribute to link prediction and inductive generalization through controlled ablation studies.</p>
+<p class="project-links"><a href="https://github.com/jackhadaway/phot" target="_blank" rel="noopener">GitHub repository <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+</article>
 </section>
-<section class="video-section" aria-labelledby="video-heading">
-<h2 id="video-heading">Vectors and representation</h2>
-<p>A short introduction to vectors from 3Blue1Brown’s Essence of Linear Algebra series.</p>
-<iframe src="https://www.youtube-nocookie.com/embed/fNk_zzaMoSs" title="Vectors, chapter 1 of Essence of Linear Algebra by 3Blue1Brown" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<p><a href="https://www.youtube.com/watch?v=fNk_zzaMoSs">Watch on YouTube</a> · <a href="https://www.math.fsu.edu/">Visit FSU Mathematics</a></p>
+<section id="interests" class="research-section" aria-labelledby="research-interests-heading">
+<h2 id="research-interests-heading">Research interests</h2>
+<dl class="interest-list">
+<div><dt>Graph representation learning</dt><dd>Learning representations that capture structural and relational information in knowledge graphs.</dd></div>
+<div><dt>Inductive generalization</dt><dd>Developing models that can reason over unseen entities using transferable relational structure.</dd></div>
+<div><dt>Topological data analysis</dt><dd>Using persistent homology to characterize connectivity and multiscale structure in graph-based representations.</dd></div>
+<div><dt>Optimal transport</dt><dd>Comparing distributions of structural information and incorporating transport-based comparisons into machine learning models.</dd></div>
+</dl>
 </section>
 </main>
-<footer class="wrap footer"><span>Benjamin "Jack" Hadaway · Florida State University</span><span class="footer-links"><a href="https://www.linkedin.com/in/benjamin-jack-hadaway" rel="me noopener">LinkedIn</a><a href="#main">Back to content ↑</a></span></footer>
+<footer class="wrap footer"><span>Benjamin "Jack" Hadaway · Florida State University</span><span class="footer-links"><a href="https://www.linkedin.com/in/benjamin-jack-hadaway" rel="me noopener">LinkedIn</a><a href="https://github.com/jackhadaway" rel="me noopener">GitHub</a><a href="#main">Back to content ↑</a></span></footer>
 </body>
 </html>

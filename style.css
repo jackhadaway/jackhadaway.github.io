@@ -24,6 +24,7 @@ h2{font-size:clamp(1.45rem,3vw,2rem)}
 .subtitle{font-size:clamp(1rem,2.3vw,1.3rem);font-weight:600;margin:.8rem 0}
 .intro{font-size:1.12rem;color:var(--muted);max-width:59ch}
 .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.65rem}
+.profile-actions{display:flex;flex-wrap:wrap;gap:.7rem}
 .button{display:inline-flex;gap:.6rem;align-items:center;background:var(--green);color:white;border:1px solid var(--green);border-radius:4px;padding:.65rem .95rem;text-decoration:none;font-size:.9rem;font-weight:650}
 .button:hover{background:#15382d;color:white}
 .secondary{background:transparent;color:var(--green)}
@@ -31,17 +32,31 @@ figure{margin:0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:5px}
 .portrait{max-width:420px;justify-self:end}
 .portrait img{aspect-ratio:4/5;object-fit:cover}
-.footer-links{display:flex;gap:1.25rem}
+.footer-links{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 figcaption{font-size:.81rem;color:var(--muted);margin-top:.5rem}
-.home-links,.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.home-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
 .home-links{margin-top:clamp(2.5rem,6vw,5rem)}
-.home-links>div,.topic-grid article{border-top:1px solid var(--line);padding-top:1.25rem}
-.home-links p,.topic-grid p,.portfolio-list p{color:var(--muted)}
+.home-links>div{border-top:1px solid var(--line);padding-top:1.25rem}
+.home-links p,.portfolio-list p{color:var(--muted)}
 .page-intro{margin-bottom:2.5rem}
 .page-intro>a{display:inline-block;margin-bottom:1.1rem}
-.video-section{margin-top:3rem;max-width:720px}
-.video-section iframe{display:block;border:0;width:100%;aspect-ratio:16/9;background:#172f27}
+.research-intro .intro{max-width:75ch}
+.research-section{max-width:900px;border-top:1px solid var(--line);padding-top:1.7rem;margin-top:3rem}
+.research-section>h2{margin-bottom:1.5rem}
+.research-project{max-width:820px}
+.project-header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:.8rem 1.5rem}
+.project-header>div{flex:1 1 340px}
+.project-header h3{font:400 1.8rem/1.15 var(--serif);margin:0 0 .4rem}
+.project-subtitle{font-weight:650;line-height:1.45;margin:0;max-width:52ch}
+.project-status{background:#e9eee7;color:var(--green);border:1px solid var(--line);border-radius:4px;padding:.3rem .65rem;font-size:.8rem;font-weight:650}
+.project-meta{font-size:.9rem;color:var(--muted);margin:.6rem 0 1.1rem}
+.research-project>p:not(.project-meta):not(.project-links){max-width:75ch}
+.project-links{margin-top:1.2rem;font-weight:650}
+.interest-list{margin:0;max-width:820px}
+.interest-list>div{display:grid;grid-template-columns:minmax(190px,1fr) 2.2fr;gap:.5rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}
+.interest-list dt{font-weight:650;line-height:1.45}
+.interest-list dd{margin:0;color:var(--muted)}
 .portfolio-list{list-style:none;padding:0;margin:0;max-width:800px}
 .portfolio-list li{border-top:1px solid var(--line);padding:1.25rem 0}
 .portfolio-list p{margin:.55rem 0 0}
@@ -63,4 +78,4 @@ figcaption{font-size:.81rem;color:var(--muted);margin-top:.5rem}
 .revision-note p{margin:.7rem 0 0;max-width:68ch;color:var(--muted)}
 .revised-draft h2{margin-bottom:1rem}
 .footer{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1rem;padding-block:1.25rem;color:var(--muted);font-size:.86rem}
-@media(max-width:690px){.wrap{width:calc(100% - 32px)}.hero,.home-links,.topic-grid{grid-template-columns:1fr}.hero figure{max-width:360px;justify-self:start}.bar{gap:.55rem 1rem}.artifact-heading{display:block}.document-actions{margin-top:1rem}.document-pages{gap:1rem}.document-pages figure{padding:.35rem}}
+@media(max-width:690px){.wrap{width:calc(100% - 32px)}.hero,.home-links{grid-template-columns:1fr}.hero figure{max-width:360px;justify-self:start}.bar{gap:.55rem 1rem}.artifact-heading{display:block}.document-actions{margin-top:1rem}.document-pages{gap:1rem}.document-pages figure{padding:.35rem}.research-section{margin-top:2.5rem}.project-header>div{flex-basis:100%}.interest-list>div{grid-template-columns:1fr;gap:.35rem}}
