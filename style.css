@@ -76,7 +76,7 @@ figcaption{font-size:.81rem;color:var(--muted);margin-top:.5rem}
 .document-pages figcaption{text-align:center}
 .revision-note{margin-bottom:1.5rem;background:transparent}
 .revision-note p{margin:.7rem 0 0;max-width:68ch;color:var(--muted)}
-.revised-draft h2{margin:2.25rem 0 1rem}
+.revised-draft h2{margin:3.5rem 0 1rem}
 .revised-draft ul{margin:0 0 1.35rem;padding-left:1.35rem}
 .revised-draft a{overflow-wrap:anywhere}
 .footer{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1rem;padding-block:1.25rem;color:var(--muted);font-size:.86rem}
